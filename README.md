@@ -120,7 +120,7 @@ MERN_E-COMMERCE/
 
 1. **Depoyu klonlayın**
 ```bash
-git clone https://github.com/ualperen41/MERNECOMMERCE.git
+git clone https://github.com/furkan-culha/MERNECOMMERCE.git
 cd MERN_E-COMMERCE
 ```
 
